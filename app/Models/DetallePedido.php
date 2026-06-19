@@ -22,3 +22,4 @@ class DetallePedido extends Model
         'precioUnitario',
     ];
 }
+//publico pedidos//
