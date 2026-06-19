@@ -18,3 +18,4 @@ class Pago extends Model
         'estadoPago',
     ];
 }
+//hkjhkhkhk
